@@ -1,1 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guia HTML & CSS - Meu Aprendizado</title>
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  
+  <!-- Seu CSS separado -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+  <!-- HEADER -->
+  <header class="hero-bg text-white py-6 shadow-xl">
+    <div class="max-w-6xl mx-auto px-6 flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <div class="w-12 h-12 bg-white/20 backdrop-blur-md rounded-2xl flex items-center justify-center text-3xl">
+          📚
+        </div>
+        <div>
+          <h1 class="title-font text-4xl font-bold tracking-tight">Meu Guia HTML</h1>
+          <p class="text-blue-100">O que aprendi até agora</p>
+        </div>
+      </div>
+      
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+        <a href="#" class="hover:text-white transition-colors">Início</a>
+        <a href="#" class="hover:text-white transition-colors">Conceitos</a>
+        <a href="#" class="hover:text-white transition-colors">Projetos</a>
+        <a href="#" class="hover:text-white transition-colors">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero-bg py-20">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full mb-6">
+        <span class="relative flex h-3 w-3">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-3 w-3 bg-green-400"></span>
+        </span>
+        <span class="text-sm font-medium">Em desenvolvimento</span>
+      </div>
+      
+      <h1 class="title-font text-6xl md:text-7xl font-bold mb-6 leading-tight">
+        Esse site é um guia<br>do que <span class="text-yellow-300">aprendi</span>
+      </h1>
+      
+      <p class="max-w-2xl mx-auto text-xl text-blue-100 mb-10">
+        Um espaço organizado para registrar meu progresso em HTML, CSS e desenvolvimento web.
+      </p>
+
+      <div class="flex justify-center gap-4">
+        <a href="#conteudo" 
+           class="bg-white text-zinc-900 px-8 py-4 rounded-2xl font-semibold flex items-center gap-3 hover:scale-105 transition-transform">
+          <i class="fas fa-arrow-down"></i>
+          Ver conteúdo
+        </a>
+        <button onclick="window.open('https://github.com', '_blank')"
+          class="border border-white/50 hover:bg-white/10 px-8 py-4 rounded-2xl font-semibold transition-colors">
+          Ver no GitHub
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main id="conteudo" class="max-w-6xl mx-auto px-6 py-16">
+    <div class="grid md:grid-cols-2 gap-8">
+
+      <!-- Card 1 -->
+      <div class="card bg-zinc-900 rounded-3xl p-8 border border-zinc-800">
+        <div class="flex items-center gap-4 mb-6">
+          <div class="w-12 h-12 bg-blue-500/10 rounded-2xl flex items-center justify-center text-3xl">🏷️</div>
+          <div>
+            <h2 class="text-2xl font-semibold">Títulos</h2>
+            <p class="text-zinc-400">h1 até h6</p>
+          </div>
+        </div>
+        <div class="code-bg rounded-2xl p-6 text-sm font-mono text-emerald-300 mb-6">
+          &lt;h1&gt;Título Principal&lt;/h1&gt;<br>
+          &lt;h2&gt;Subtítulo&lt;/h2&gt;
+        </div>
+        <p class="text-zinc-400">Usados para estruturar a hierarquia de conteúdo da página.</p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card bg-zinc-900 rounded-3xl p-8 border border-zinc-800">
+        <div class="flex items-center gap-4 mb-6">
+          <div class="w-12 h-12 bg-purple-500/10 rounded-2xl flex items-center justify-center text-3xl">📝</div>
+          <div>
+            <h2 class="text-2xl font-semibold">Parágrafos</h2>
+            <p class="text-zinc-400">Tag &lt;p&gt;</p>
+          </div>
+        </div>
+        <div class="code-bg rounded-2xl p-6 text-sm font-mono text-emerald-300 mb-6">
+          &lt;p&gt;Este é um parágrafo de texto.&lt;/p&gt;
+        </div>
+        <p class="text-zinc-400">Elemento básico para textos contínuos.</p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card bg-zinc-900 rounded-3xl p-8 border border-zinc-800">
+        <div class="flex items-center gap-4 mb-6">
+          <div class="w-12 h-12 bg-amber-500/10 rounded-2xl flex items-center justify-center text-3xl">📋</div>
+          <div>
+            <h2 class="text-2xl font-semibold">Listas</h2>
+            <p class="text-zinc-400">ul + li</p>
+          </div>
+        </div>
+        <div class="code-bg rounded-2xl p-6 text-sm font-mono text-emerald-300 mb-6">
+          &lt;ul&gt;<br>
+            &lt;li&gt;Item 1&lt;/li&gt;<br>
+          &lt;/ul&gt;
+        </div>
+        <p class="text-zinc-400">Ótimas para organizar informações.</p>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="card bg-zinc-900 rounded-3xl p-8 border border-zinc-800 relative overflow-hidden">
+        <div class="flex items-center gap-4 mb-6">
+          <div class="w-12 h-12 bg-rose-500/10 rounded-2xl flex items-center justify-center text-3xl">🖼️</div>
+          <div>
+            <h2 class="text-2xl font-semibold">Imagens</h2>
+            <p class="text-zinc-400">Tag &lt;img&gt;</p>
+          </div>
+        </div>
+        
+        <div class="rounded-2xl overflow-hidden mb-6 border border-zinc-700">
+          <img src="https://picsum.photos/id/1015/800/400" 
+               alt="Exemplo de imagem profissional" 
+               class="w-full h-48 object-cover">
+        </div>
+        
+        <div class="code-bg rounded-2xl p-6 text-sm font-mono text-emerald-300">
+          &lt;img src="imagem.jpg" alt="descrição"&gt;
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Seção CSS -->
+    <div class="mt-16 bg-zinc-900 rounded-3xl p-10 border border-zinc-800">
+      <h3 class="text-2xl font-semibold mb-6 flex items-center gap-3">
+        <i class="fas fa-palette"></i>
+        Estilização com CSS
+      </h3>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-zinc-800 p-6 rounded-2xl">
+          <p class="font-medium mb-2">Background Color</p>
+          <code class="text-emerald-400 text-sm">background-color: #1e2937;</code>
+        </div>
+        <div class="bg-zinc-800 p-6 rounded-2xl">
+          <p class="font-medium mb-2">Flexbox & Grid</p>
+          <code class="text-emerald-400 text-sm">display: flex; / grid</code>
+        </div>
+        <div class="bg-zinc-800 p-6 rounded-2xl">
+          <p class="font-medium mb-2">Hover Effects</p>
+          <code class="text-emerald-400 text-sm">transition: all 0.3s;</code>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-black py-12 border-t border-zinc-900">
+    <div class="max-w-6xl mx-auto px-6 text-center text-zinc-500">
+      <p>Feito com ❤️ enquanto aprendo desenvolvimento web</p>
+      <p class="mt-2 text-sm">Kelvin • 2026</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: #09090b;     /* Fundo bem escuro */
+  color: #e4e4e7;                /* Cor principal do texto (claro) */
+}
+
+.title-font {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+/* Cores personalizadas */
+.hero-bg {
+  background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+}
+
+.card {
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+
+.code-bg {
+  background: linear-gradient(145deg, #0f172a, #1e2937);
+  color: #67e8f9;   /* Cor mais visível para código */
+}
+
+/* Melhorando contraste geral */
+h1, h2, h3 {
+  color: #f4f4f5;
+}
+
+p, li, a {
+  color: #d4d4d8;
+}
+
+.text-zinc-400 {
+  color: #a1a1aa !important;
+}
+
+/* Garante que links fiquem visíveis */
+a {
+  color: #60a5fa;
+}
+
+a:hover {
+  color: #93c5fd;
+}
